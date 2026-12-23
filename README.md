@@ -37,7 +37,4 @@ Improved visibility into hospital operations
 Better understanding of billing vs insurance coverage gaps
 Identification of high-demand diagnosis categories
 Support for efficient bed and resource utilization
-
-8. Screenshot
-https://github.com/Gunjan200/Cure-City-Hospital-Analytics/blob/main/Cure%20City%20Hospital%20Dashboard.png
    
